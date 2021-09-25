@@ -1,0 +1,28 @@
+# Members
+
+{| class="wikitable" 
+|-
+! style="font-weight:bold;" | Collaborators
+! Jiawei Huang (Student 1)
+! Stephanie Lewis (Student 2)
+! Nicholas Turci (Student 3)
+! 
+|-
+| style="font-weight:bold;" | Responsibilities
+| Develop feat_PersonalInfo
+| Develop Branch_appointments_5
+| Develop feat_ContactDetails
+| 
+|-
+| 
+| Merge Code to Master
+| Merge Code to Master
+| Merge Code to Master
+| 
+|-
+| 
+| Create website
+| Create wiki pages
+| Create readme page
+| 
+|}
